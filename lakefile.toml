@@ -1,0 +1,22 @@
+name = "ecma262"
+version = "0.1.0"
+license = "Apache-2.0"
+defaultTargets = ["Ecma262", "Checks"]
+
+# Equation, unfolding and match congruence theorems that a proof realizes on an
+# asynchronous elaboration branch are written to the public olean with their
+# proofs. Synchronous elaboration exports them as statements, like every other
+# theorem, which keeps the public oleans that importers load small.
+[leanOptions]
+Elab.async = false
+
+[[lean_lib]]
+name = "Ecma262"
+
+[[lean_lib]]
+name = "Checks"
+
+[[lean_exe]]
+name = "ecma-run"
+root = "RunRealm"
+srcDir = "tools"

@@ -1,0 +1,7 @@
+.lake/
+__pycache__/
+docs/
+# Inputs fetched and checked by tools/fetch_spec.sh
+spec/*.html
+spec/*.txt
+!spec/UNICODE-LICENSE.txt
